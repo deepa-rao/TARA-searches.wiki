@@ -1,1 +1,1 @@
-![TARA Sample Locations](http://taraoceans.sb-roscoff.fr/EukDiv/#figureW1)
+![TARA Sample Locations](http://taraoceans.sb-roscoff.fr/EukDiv/images/FigW-01.png)
