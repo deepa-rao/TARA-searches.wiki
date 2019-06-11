@@ -10,6 +10,7 @@ Look into TARA's 16s ([Sunagawa](https://www.nature.com/articles/s41467-017-0234
 6. How to do a BLAST search against my own database? Create a conda environment, install blast and biophythone, format the blast database, use **blastN,P,X** to search, create an output format flag to put the data into a tab delimited file
 7. Proteic domain identification / Unigene cluster composition and properties
 
+* [Sunagawa "Structure and function of the global ocean microbiome](http://ocean-microbiome.embl.de/companion.html)
 * [Eukaryotic Diversity TARA](http://taraoceans.sb-roscoff.fr/EukDiv/)
 * [TARA Eukaryotic Gene Catalog](https://www.genoscope.cns.fr/tara/)
 * [Heatmap of Cosmopolitan OTU distribution](http://taraoceans.sb-roscoff.fr/EukDiv/data/Database_W7_Cosmopolitan_OTUS_distribution.pdf)
