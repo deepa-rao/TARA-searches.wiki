@@ -9,6 +9,11 @@ Look into TARA's 16s ([Sunagawa](https://www.nature.com/articles/s41467-017-0234
 5. Do a BLAST search of my Phaeo genes against the unigenes files
 6. How to do a BLAST search against my own database? Create a conda environment, install blast and biophythone, format the blast database, use **blastN,P,X** to search, create an output format flag to put the data into a tab delimited file
 7. Proteic domain identification / Unigene cluster composition and properties
+8. Find OTU confidence when doing Phaeo search
+9. Compare TARA vs NCBI, make sure there are two positives and no false positives
+10. Search in nucleotide space, be vary of the e-value
+11. Search methionine synthase pathways and also think about Hummer (markov model based search that does a protein alignment and recruits similar protein sequences. NB: it is less conservative than NCBI Blast)
+12. Search W2 data for all possible Phaeo species (do a GREP search for Phaeocystis)
 
 * [De Vargas "Eukaryotic diversity in the sunlit ocean](http://taraoceans.sb-roscoff.fr/EukDiv/)
 * ["Global Ocean Atlas of Eukaryotic Genes"](https://www.nature.com/articles/s41467-017-02342-1)
