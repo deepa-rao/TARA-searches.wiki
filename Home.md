@@ -11,6 +11,7 @@ Look into TARA's 16s ([Sunagawa](https://www.nature.com/articles/s41467-017-0234
 7. Proteic domain identification / Unigene cluster composition and properties
 
 * [De Vargas "Eukaryotic diversity in the sunlit ocean](http://taraoceans.sb-roscoff.fr/EukDiv/)
+* ["Global Ocean Atlas of Eukaryotic Genes"](https://www.nature.com/articles/s41467-017-02342-1)
 * [Sunagawa "Structure and function of the global ocean microbiome](http://ocean-microbiome.embl.de/companion.html)
 * [Eukaryotic Diversity TARA](http://taraoceans.sb-roscoff.fr/EukDiv/)
 * [TARA Eukaryotic Gene Catalog](https://www.genoscope.cns.fr/tara/)
