@@ -1,1 +1,15 @@
 Welcome to the TARA-searches wiki!
+
+Look into TARA's 16s ([Sunagawa](https://www.nature.com/articles/s41467-017-02342-1)) and 18s ([De Vargas](https://science.sciencemag.org/content/sci/348/6237/1261605.full.pdf)) to inspect protists and proteins.
+
+1. Use the processed [TARA databases](http://taraoceans.sb-roscoff.fr/EukDiv/) _not_ the raw ones
+2. Examine the v9 rDNA for OTUs
+3. Eukaryotic metatranscriptomics 
+4. Unigene sequence database -- A unigene is a gene that is unique to a specific species (OTU). This database has 116 million unigenes and it a large file
+5. Do a BLAST search of my Phaeo genes against the unigenes files
+6. How to do a BLAST search against my own database? Create a conda environment, install blast and biophythone, format the blast database, use **blastN,P,X** to search, create an output format flag to put the data into a tab delimited file
+7. Proteic domain identification / Unigene cluster composition and properties
+
+* [Eukaryotic Diversity TARA](http://taraoceans.sb-roscoff.fr/EukDiv/)
+* [TARA Eukaryotic Gene Catalog](https://www.genoscope.cns.fr/tara/)
+* [Heatmap of Cosmopolitan OTU distribution](http://taraoceans.sb-roscoff.fr/EukDiv/data/Database_W7_Cosmopolitan_OTUS_distribution.pdf)
